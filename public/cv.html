@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>السيرة الذاتية — أحمد صابر أحمد</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #090e1b;
+        --paper: #ffffff;
+        --sidebar: #f4f7fb;
+        --ink: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --line: #e2e8f0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+        background:
+          radial-gradient(60% 40% at 15% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 70%),
+          var(--bg);
+        color: var(--ink);
+        line-height: 1.65;
+        padding: 24px 16px 56px;
+        min-height: 100vh;
+      }
+
+      .toolbar {
+        max-width: 880px;
+        margin: 0 auto 18px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .toolbar-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 9px 16px;
+        border-radius: 9px;
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: rgba(16, 25, 45, 0.92);
+        color: #f8fafc;
+      }
+
+      .btn:hover {
+        background: #16213a;
+      }
+
+      .btn.primary {
+        background: #38bdf8;
+        border-color: #38bdf8;
+        color: #061325;
+      }
+
+      .btn.whatsapp {
+        background: #22c55e;
+        border-color: #22c55e;
+        color: #052e16;
+      }
+
+      .sheet {
+        max-width: 880px;
+        margin: 0 auto;
+        background: var(--paper);
+        border-radius: 16px;
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 265px 1fr;
+        box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.65);
+      }
+
+      .sidebar {
+        background: var(--sidebar);
+        border-left: 1px solid var(--line);
+        padding: 30px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+      }
+
+      .photo-box {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid #cbd5e1;
+        background: #0f172a;
+      }
+
+      .photo-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 48% 40%;
+        transform: scale(1.38);
+        transform-origin: 48% 42%;
+        display: block;
+      }
+
+      .photo-box.custom img {
+        object-position: center;
+        transform: none;
+      }
+
+      .side-title {
+        font-family: "Alexandria", sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--ink);
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid #cbd5e1;
+      }
+
+      .contact-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      .contact-label {
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        color: #64748b;
+      }
+
+      .contact-value {
+        color: var(--ink);
+        text-decoration: none;
+        word-break: break-word;
+      }
+
+      .mono {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 11.5px;
+        direction: ltr;
+        unicode-bidi: isolate;
+        display: inline-block;
+      }
+
+      .skill-group {
+        margin-bottom: 11px;
+      }
+
+      .skill-group:last-child {
+        margin-bottom: 0;
+      }
+
+      .skill-group-title {
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .skill-group-text {
+        font-size: 11.5px;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .content {
+        padding: 34px 36px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+      }
+
+      header {
+        border-bottom: 1.5px solid var(--line);
+        padding-bottom: 16px;
+      }
+
+      h1 {
+        font-family: "Alexandria", sans-serif;
+        font-size: 29px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .role {
+        margin-top: 5px;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--accent);
+        direction: ltr;
+        text-align: right;
+      }
+
+      .subline {
+        margin-top: 3px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      section h2 {
+        font-family: "Alexandria", sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--ink);
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      p {
+        font-size: 13.5px;
+        color: var(--muted);
+        line-height: 1.75;
+      }
+
+      .entry {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 4px 12px;
+      }
+
+      .entry-title {
+        font-size: 14.5px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .entry-sub {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .entry-date {
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .bullet-list {
+        margin-top: 8px;
+        padding-right: 18px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .bullet-list li {
+        margin-bottom: 5px;
+        line-height: 1.65;
+      }
+
+      .inline-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .inline-link:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 720px) {
+        .sheet {
+          grid-template-columns: 1fr;
+        }
+        .sidebar {
+          border-left: none;
+          border-bottom: 1px solid var(--line);
+        }
+        .photo-box {
+          max-width: 210px;
+        }
+        .content {
+          padding: 26px 22px;
+        }
+      }
+
+      @page {
+        size: A4;
+        margin: 8mm;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+        .toolbar {
+          display: none !important;
+        }
+        .sheet {
+          border-radius: 0;
+          box-shadow: none;
+          max-width: none;
+          grid-template-columns: 230px 1fr;
+        }
+        .sidebar {
+          background: #f4f7fb !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        a {
+          color: var(--ink) !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <a class="btn" href="./">العودة إلى البورتفوليو</a>
+      <div class="toolbar-actions">
+        <a class="btn whatsapp" href="https://wa.me/201065181052" target="_blank" rel="noopener noreferrer">واتساب مباشر</a>
+        <a class="btn" href="./assets/aistudio/Ahmed_Saber_Ahmed_-_IT_Technical_Support_CV_b94e7ae0.pdf" download="Ahmed_Saber_Ahmed_IT_Support_CV.pdf">تحميل النسخة PDF</a>
+        <button class="btn primary" type="button" onclick="window.print()">طباعة / حفظ كـ PDF</button>
+      </div>
+    </div>
+
+    <main class="sheet">
+      <aside class="sidebar">
+        <div class="photo-box" id="photoBox">
+          <img
+            id="cvPhoto"
+            src="./assets/aistudio/WhatsApp_Image_2026-12-26_at_8.08.35_AM_c138b926.jpeg"
+            alt="أحمد صابر أحمد"
+          />
+        </div>
+
+        <div>
+          <div class="side-title">بيانات التواصل</div>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">البريد الإلكتروني</span>
+              <a class="contact-value mono" href="mailto:ahmedsaberr43@gmail.com">ahmedsaberr43@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">هاتف / واتساب</span>
+              <a class="contact-value mono" href="https://wa.me/201065181052">01065181052</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a class="contact-value mono" href="https://www.linkedin.com/in/ahmed-saber-999657424" target="_blank" rel="noopener noreferrer">in/ahmed-saber-999657424</a>
+            </li>
+            <li>
+              <span class="contact-label">محل الإقامة</span>
+              <span class="contact-value">بنها، مصر</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="side-title">اللغات</div>
+          <div class="skill-group">
+            <div class="skill-group-title">العربية</div>
+            <div class="skill-group-text">اللغة الأم (Native)</div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">الإنجليزية</div>
+            <div class="skill-group-text">متوسط (Intermediate — B1)</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="side-title">المهارات الشخصية</div>
+          <div class="skill-group-text">
+            الاستماع الفعّال، التواصل الواضح، الصبر تحت الضغط، حل المشكلات المنظم، وإدارة الوقت.
+          </div>
+        </div>
+      </aside>
+
+      <div class="content">
+        <header>
+          <h1>أحمد صابر أحمد</h1>
+          <div class="role">IT Technical Support | Help Desk</div>
+          <div class="subline">بكالوريوس نظم المعلومات الإدارية (MIS) · معاهد العبور العالي · دفعة 2026</div>
+        </header>
+
+        <section>
+          <h2>الملخص المهني</h2>
+          <p>
+            خريج نظم المعلومات الإدارية (2026) بأساس تقني قوي في تطوير التطبيقات، أتمتة سير العمل، واستكشاف أعطال الأنظمة. يجمع بين مهارات التواصل مع العملاء من العمل في Vodafone والخبرة العملية في الهاردوير وأنظمة التشغيل والشبكات الأساسية ودعم المستخدمين عن بُعد.
+          </p>
+        </section>
+
+        <section>
+          <h2>الخبرة العملية</h2>
+          <div class="entry">
+            <div>
+              <div class="entry-title" dir="ltr" style="text-align:right;">Customer Service &amp; Call Center Representative</div>
+              <div class="entry-sub">Vodafone · مدينة السادس من أكتوبر، مصر</div>
+            </div>
+            <div class="entry-date">نوفمبر 2026 – حتى الآن</div>
+          </div>
+          <ul class="bullet-list">
+            <li>التعامل باحترافية مع حجم كبير من استفسارات العملاء وتحديد الأسباب الجذرية وتقديم حلول خطوة بخطوة.</li>
+            <li>توثيق المشكلات بدقة وتصعيد الحالات المعقدة وفق الإجراءات المعتمدة مع الحفاظ على رضا العملاء.</li>
+            <li>توصيل المعلومات التقنية والخدمية بأسلوب واضح وبسيط يناسب المستخدمين.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>المهارات التقنية</h2>
+          <div class="skill-group">
+            <div class="skill-group-title">الهاردوير وأنظمة التشغيل</div>
+            <div class="skill-group-text">CPU, RAM, HDD/SSD، تثبيت البرامج، استكشاف أعطال Windows (التثبيت، التعريفات، الصلاحيات، الأداء)، ودعم Android و iOS.</div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">الشبكات الأساسية و CMD</div>
+            <div class="skill-group-text">IP Address, DNS, DHCP, Gateway, Subnet Mask, TCP/IP، LAN/WAN، أعطال الراوتر و Wi-Fi، وأوامر CMD/PowerShell (ping, ipconfig, tracert).</div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">استكشاف الأعطال والدعم عن بُعد</div>
+            <div class="skill-group-text">انقطاع الإنترنت، بطء الأجهزة، الطابعات وقائمة الانتظار، Remote Desktop و AnyDesk، التوثيق، التصعيد، Ticketing، وأساسيات ITIL.</div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">البرمجيات والأتمتة</div>
+            <div class="skill-group-text">Microsoft Office (متوسط)، أتمتة سير العمل عبر n8n، Debugging، أساسيات Firebase (قواعد البيانات والمصادقة)، وأساسيات API Testing.</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>مشروع التخرج (2026)</h2>
+          <div class="entry">
+            <div>
+              <div class="entry-title">موبايل أبلكيشن عن المفقودات (مفقودات / لقيتك)</div>
+              <div class="entry-sub" dir="ltr" style="text-align:right;">Flutter · Dart · Firebase · Figma</div>
+            </div>
+            <div class="entry-date">
+              <a class="inline-link" href="https://ai.studio/apps/4e5ee72b-2ae6-4604-b2d8-6fb97a4b7084" target="_blank" rel="noopener noreferrer">رابط التطبيق المباشر</a>
+            </div>
+          </div>
+          <ul class="bullet-list">
+            <li>تصميم وبناء تطبيق موبايل لتسهيل الإبلاغ عن المفقودات وتتبعها واستردادها عبر واجهة منظمة.</li>
+            <li>تنفيذ المصادقة ومزامنة البيانات لحظياً عبر Firebase، والنماذج الأولية عبر Figma، مع اختبار قابلية الاستخدام وتصحيح الأخطاء.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>التعليم</h2>
+          <div class="entry">
+            <div>
+              <div class="entry-title">بكالوريوس نظم المعلومات الإدارية (MIS)</div>
+              <div class="entry-sub">معاهد العبور العالي (Higher Institute of Obour)</div>
+            </div>
+            <div class="entry-date">2026</div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script>
+      try {
+        const saved = localStorage.getItem("ahmed_portfolio_avatar_v1");
+        if (saved) {
+          document.getElementById("cvPhoto").src = saved;
+          document.getElementById("photoBox").classList.add("custom");
+        }
+      } catch {
+        // Keep default real photo
+      }
+    </script>
+  </body>
+</html>
